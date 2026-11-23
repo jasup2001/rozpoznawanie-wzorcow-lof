@@ -1,0 +1,94 @@
+{
+  "stage": "etap2_rozwojowy",
+  "stage_date": "2026-11-23",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "k": [
+    5,
+    10,
+    20,
+    40,
+    80
+  ],
+  "budget": 20,
+  "distance": "euclidean",
+  "scaling": "none; equal feature units",
+  "adaptacja": {
+    "n_background": [
+      400,
+      100
+    ],
+    "centers": [
+      [
+        -3,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "std": [
+      0.8,
+      0.2
+    ],
+    "anomalies": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        0.8
+      ]
+    ]
+  },
+  "maskowanie": {
+    "n_background": 400,
+    "center": [
+      0,
+      0
+    ],
+    "std": 0.55,
+    "m": 30,
+    "anomaly_center": [
+      4,
+      0
+    ],
+    "anomaly_std": 0.08
+  },
+  "prediction_before_runs": {
+    "maskowanie": "k=10: sąsiedzi anomalii głównie w grupie, LOF bliski 1; k=40: sąsiedztwo wychodzi poza grupę, oczekiwany wzrost LOF i recall@20. Brak założenia monotoniczności dla wszystkich k.",
+    "adaptacja": "LOF może wyżej ocenić punkt odstający od gęstej grupy niż ranking odległości. Nie gwarantujemy przewagi dla obu punktów i wszystkich losowań."
+  },
+  "terminal_seeds_not_used": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "ties": "LOF: all boundary ties included; ranking: score descending, ID ascending",
+  "ap": "threshold-grouped non-interpolated average precision; sklearn cross-check",
+  "status": "adaptacja własna; brak potwierdzenia akceptacji prowadzącego"
+}

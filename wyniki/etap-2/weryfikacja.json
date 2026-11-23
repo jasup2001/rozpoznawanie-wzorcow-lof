@@ -1,0 +1,33 @@
+[
+  {
+    "test": "4 punkty; wzory i niezależne pętle",
+    "status": "OK"
+  },
+  {
+    "test": "remis na granicy; dwóch sąsiadów dla k=1",
+    "status": "OK"
+  },
+  {
+    "test": "scikit-learn i jednolita skala/przesunięcie, k=5",
+    "status": "OK",
+    "max_abs_error": 3.277600413298387e-10
+  },
+  {
+    "test": "scikit-learn i jednolita skala/przesunięcie, k=10",
+    "status": "OK",
+    "max_abs_error": 1.79107839670678e-10
+  },
+  {
+    "test": "scikit-learn i jednolita skala/przesunięcie, k=20",
+    "status": "OK",
+    "max_abs_error": 1.1724576864935443e-10
+  },
+  {
+    "test": "AP ręcznie=5/6, AP z remisami vs sklearn, recall",
+    "status": "OK"
+  },
+  {
+    "test": "odrzucanie błędnego k i identycznych punktów",
+    "status": "OK"
+  }
+]

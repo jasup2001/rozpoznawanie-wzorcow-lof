@@ -1,0 +1,15 @@
+{
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.7",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.1"
+  },
+  "elapsed_seconds": 1.8459141000003,
+  "source_sha256": "797479aa98c807604a2017081706917df9264431fce8bb418570b83f5f71936e",
+  "experiment_count": 100,
+  "data_sets": 10,
+  "all_50_lof_runs_match_sklearn": true
+}
